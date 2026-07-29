@@ -10,8 +10,6 @@
 ## repos
 
 - [takyonic](https://github.com/hocestnonsatis/takyonic)
-- [sherion](https://github.com/hocestnonsatis/sherion)
 - [propaga](https://github.com/hocestnonsatis/propaga)
-- [qast](https://github.com/hocestnonsatis/qast)
 - [virtual-ohmic-logic-testbench](https://github.com/hocestnonsatis/virtual-ohmic-logic-testbench)
-- [xiaomi-debloater](https://github.com/hocestnonsatis/xiaomi-debloater)
+
